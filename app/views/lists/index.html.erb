@@ -1,0 +1,22 @@
+<div class="container mt-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h1>Mes Listes</h1>
+  </div>
+
+  <div class="row">
+    <% @lists.each do |list| %>
+      <div class="col-12 col-sm-6 col-md-4 mb-4">
+        <%= link_to list_path(list), class: "text-decoration-none" do %>
+          <div class="card-movie shadow h-100">
+            <div class="bg-dark text-white d-flex align-items-center justify-content-center" style="height: 200px; font-size: 2rem;">
+              <%= list.name[0..1].upcase %>
+            </div>
+            <div class="p-3 text-center">
+              <h3 class="m-0"><%= list.name %></h3>
+            </div>
+          </div>
+        <% end %>
+      </div>
+    <% end %>
+  </div>
+</div>

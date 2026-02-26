@@ -1,0 +1,7 @@
+<h1>Ajouter un film à la liste <%= @list.name %></h1>
+
+<%= simple_form_for [@list, @bookmark] do |f| %>
+  <%= f.association :movie, collection: Movie.all.order(:title), prompt: "Choisissez un film" %>
+  <%= f.input :comment, placeholder: "Commente ce film ?" %>
+  <%= f.button :submit, class: "btn btn-primary" %>
+<% end %>

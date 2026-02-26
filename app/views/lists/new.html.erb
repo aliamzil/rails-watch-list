@@ -1,0 +1,6 @@
+<h1>Nouvelle Liste</h1>
+<%= simple_form_for(@list) do |f| %>
+  <%= f.input :name %>
+  <%= f.button :submit, class: "btn btn-primary" %>
+<% end %>
+<%= link_to "Annuler", lists_path %>

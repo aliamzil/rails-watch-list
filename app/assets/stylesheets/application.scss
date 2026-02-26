@@ -1,0 +1,39 @@
+// app/assets/stylesheets/application.scss
+
+// 1. Import des polices
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital@0;1&display=swap');
+
+// 2. Définition des variables (Rouge Cinéma & Blanc Cassé)
+$cinema-red: #8B0000;
+$off-white: #FDF5E6;
+$dark-bg: #1A1A1A;
+
+// 3. Intégration de Bootstrap
+@import "bootstrap";
+// fichier font-awesome-sprockets est plus nécessaire ni présent dans le package, ça fait planter la compilation de CSS.
+
+// @import "font-awesome-sass";
+// @import "font-awesome-sprockets";
+// @import "font-awesome";
+
+// 4. Styles personnalisés
+body {
+  background-color: $dark-bg;
+  color: $off-white;
+  font-family: 'Playfair Display', serif;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Bebas Neue', cursive;
+  letter-spacing: 2px;
+  color: $cinema-red;
+}
+
+.card-movie {
+  background-color: $off-white;
+  color: black;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s;
+  &:hover { transform: scale(1.02); }
+}
